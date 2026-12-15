@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+data/
+backups/
+__pycache__/
+*.pyc
+.venv/
+venv/
+eval_report.*
+load_report.json
+.DS_Store
