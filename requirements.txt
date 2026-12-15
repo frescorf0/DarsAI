@@ -1,4 +1,4 @@
-streamlit>=1.43
+streamlit>=1.68.0
 langchain
 langchain-classic
 langchain-core
