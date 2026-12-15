@@ -1,0 +1,122 @@
+[
+  {
+    "id": "se_sync_01",
+    "module": "SE",
+    "question": "ما الفرق الأساسي بين توازي المهام (Task Parallelism) وتوازي البيانات (Data Parallelism)؟",
+    "expected": { "source": "", "pages": [] }
+  },
+  {
+    "id": "se_sync_02",
+    "module": "SE",
+    "question": "ما هي شروط بيرنشتاين (Bernstein's Conditions: R1 ∩ W2, R2 ∩ W1, W1 ∩ W2) الثلاثة للتأكد من عدم وجود تداخل (Non-interfering) بين مهمتين T1 و T2 لضمان حتمية النظام (Determinism)؟",
+    "expected": { "source": "", "pages": [] }
+  },
+  {
+    "id": "se_sync_03",
+    "module": "SE",
+    "question": "كيف تعمل تعليمتا Fork L و Join N في أوليّات كونواي (Conway's Primitives: Fork, Join, Quit) لإدارة التنفيذ المتوازي؟",
+    "expected": { "source": "", "pages": [] }
+  },
+  {
+    "id": "se_sync_04",
+    "module": "SE",
+    "question": "ما هي الشروط الثلاثة الأساسية (Mutual Exclusion, Progress, Bounded Waiting) الواجب توفرها لحل مشكلة المقطع الحر (Critical Section Problem)؟",
+    "expected": { "source": "", "pages": [] }
+  },
+  {
+    "id": "se_sync_06",
+    "module": "SE",
+    "question": "كيف تضمن خوارزمية بيترسون (Peterson's Algorithm: flag and turn variables) منع التدابك والتجويع بين عمليتين؟",
+    "expected": { "source": "", "pages": [] }
+  },
+  {
+    "id": "se_sync_07",
+    "module": "SE",
+    "question": "ما الفرق الجوهري بين التعليمتين الذريتين Test-and-Set (TAS) و SWAP على مستوى العتاد (Atomic Hardware Instructions)؟",
+    "expected": { "source": "", "pages": [] }
+  },
+  {
+    "id": "se_sync_08",
+    "module": "SE",
+    "question": "في السيمافور (Semaphore S)، ما هما العمليتان الذريتان P(S) / wait(S) و V(S) / signal(S)، وما تأثير كل منهما على قيمة عداد السيمافور وطابور العمليات المنتظرة (Waiting Queue)؟",
+    "expected": { "source": "", "pages": [] }
+  },
+  {
+    "id": "se_sync_09",
+    "module": "SE",
+    "question": "في مشكلة المنتج والمستهلك (Producer-Consumer Problem with Bounded Buffer)، ما الوظيفة المحددة لكل من السيمافورات الثلاثة (mutex و empty و full)؟",
+    "expected": { "source": "", "pages": [] }
+  },
+  {
+    "id": "se_sync_12",
+    "module": "SE",
+    "question": "ما الفرق الجوهري بين دلالات نمط هوار (Hoare-style Monitors: Signal-and-Urgent-Wait) ونمط ميزا (Mesa-style Monitors) في نقل التحكم عند استدعاء signal() على متغير شرطي (Condition Variable)؟",
+    "expected": { "source": "", "pages": [] }
+  },
+  {
+    "id": "se_sync_15",
+    "module": "SE",
+    "question": "كيف تستخدم خوارزمية المصرفي (Banker's Algorithm) مصفوفة الحاجة (Need) والمحاكاة للتأكد من أن حالة النظام تبقى آمنة (Safe State) قبل تلبية طلب الموارد؟",
+    "expected": { "source": "", "pages": [] }
+  },
+  {
+    "id": "gl_01",
+    "module": "GL",
+    "question": "ما الذي يعبر عنه مفهوم \"أزمة البرمجيات\" (Software Crisis) التي ظهرت في سبعينيات القرن الماضي، وما هي نتائج دراسة Standish Group (1995) حول نسب نجاح المشاريع؟",
+    "expected": { "source": "", "pages": [] }
+  },
+  {
+    "id": "gl_02",
+    "module": "GL",
+    "question": "ما هي قاعدة CQFD (Coût, Qualité, Fonctionnalités, Délai) في إدارة مشاريع البرمجيات وإلى ماذا ترمز مكوناتها؟",
+    "expected": { "source": "", "pages": [] }
+  },
+  {
+    "id": "gl_03",
+    "module": "GL",
+    "question": "كيف يُعرّف المعيار ISO 9126 الفرق بين الجودة الخارجية (External Quality) والجودة الداخلية (Internal Quality) للبرنامج؟",
+    "expected": { "source": "", "pages": [] }
+  },
+  {
+    "id": "gl_04",
+    "module": "GL",
+    "question": "ما العيوب أو المحدوديات الرئيسية للنموذج الشلالي (Waterfall Model advantages and disadvantages / drawbacks) في دورة حياة البرمجيات؟",
+    "expected": { "source": "", "pages": [] }
+  },
+  {
+    "id": "gl_05",
+    "module": "GL",
+    "question": "لماذا يُعتبر نموذج V (V-Model) تحسيناً مباشراً للنموذج الشلالي وما هي ميزته الموجهة للاختبارات (test-oriented life cycle)؟",
+    "expected": { "source": "", "pages": [] }
+  },
+  {
+    "id": "gl_06",
+    "module": "GL",
+    "question": "ما الذي تُعنى به المسارات في دورة الحياة Y (Y-Model / 2TUP) لا سيما الفرع التقني (Technical Track) والفرع المركزي (Realization Phase)؟",
+    "expected": { "source": "", "pages": [] }
+  },
+  {
+    "id": "gl_07",
+    "module": "GL",
+    "question": "ما الفرق بين علاقة التجميع (Aggregation: hollow/white diamond) وعلاقة التركيب (Composition: filled/black diamond) من حيث التشارك ودورة حياة الأجزاء في مخطط الفئات؟",
+    "expected": { "source": "", "pages": [] }
+  },
+  {
+    "id": "gl_08",
+    "module": "GL",
+    "question": "ما الذي يمثله مخطط الكيانات/الأجسام (Object Diagram) مقارنة بمخطط الفئات (Class Diagram)، ومتى يُعتبر غير متسق (Inconsistent) معه؟",
+    "expected": { "source": "", "pages": [] }
+  },
+  {
+    "id": "gl_09",
+    "module": "GL",
+    "question": "ما الغرض الرئيسي من مخطط التواصل (Communication Diagram) وفيما يختلف عن مخطط التتابع (Sequence Diagram)، وكيف تُكتب أرقام التسلسل والشرط الحارس والتكرار؟",
+    "expected": { "source": "", "pages": [] }
+  },
+  {
+    "id": "gl_10",
+    "module": "GL",
+    "question": "في مخطط النشاط (Activity Diagram)، ما الغرض من ممرات المسؤولية (Swimlanes) وما الفرق بين عقدة القرار (Decision Node) وعقدة التفرع/التجميع الموازي (Fork / Join Node)؟",
+    "expected": { "source": "", "pages": [] }
+  }
+]

@@ -1,0 +1,17 @@
+streamlit>=1.43
+langchain
+langchain-classic
+langchain-core
+langchain-community
+langchain-huggingface
+langchain-google-genai
+langchain-text-splitters
+faiss-cpu
+sentence-transformers
+torch
+pypdf
+pymupdf
+python-pptx
+pillow
+pytesseract
+pandas
