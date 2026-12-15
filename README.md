@@ -108,7 +108,7 @@ python load_test.py      # see the script header for options
 Issues and pull requests are welcome. Never include API keys, `.env` files, or user data in a commit.
 
 ### License
-Add a license of your choice (e.g. MIT) as `LICENSE`. Course material remains the property of its owners.
+Released under the MIT License (see `LICENSE`). Course material remains the property of its owners.
 
 ---
 
