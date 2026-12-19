@@ -1,10 +1,8 @@
 # DarsAI — RAG-Based Study Assistant: Answering Course Questions from Lecture Material
 
-[English](#english)
+
 
 ---
-
-## English
 
 DarsAI is a Streamlit study assistant built on Retrieval-Augmented Generation (RAG). Students ask questions about their course material (PDF / PowerPoint lessons) and get answers grounded in those documents, with sources.
 
