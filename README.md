@@ -1,6 +1,6 @@
-# DarsAI — مساعد دراسي ذكي | AI Study Assistant
+# DarsAI — RAG-Based Study Assistant: Answering Course Questions from Lecture Material
 
-[العربية](#العربية) · [English](#english)
+[English](#english)
 
 ---
 
@@ -111,35 +111,3 @@ Issues and pull requests are welcome. Never include API keys, `.env` files, or u
 Released under the MIT License (see `LICENSE`). Course material remains the property of its owners.
 
 ---
-
-## العربية
-
-**DarsAI** مساعد دراسي مبني بـ Streamlit وتقنية RAG: يرفع الطالب دروسه (PDF أو PowerPoint) ويسأل عنها، فيجيبه النموذج اعتماداً على محتوى الدروس مع ذكر المصادر.
-
-### المميزات
-- خط RAG كامل: تقطيع ← تضمينات متعددة اللغات ← بحث FAISS ← إعادة ترتيب ← إجابة عبر Gemini.
-- مسارات دراسية مشتركة مقسمة حسب المقياس.
-- رفع ملفات شخصية (بحدّ أقصى للصفحات) والمحادثة معها.
-- قراءة الصور والمستندات الممسوحة (OCR).
-- ذاكرة دلالية مؤقتة لتقليل استدعاءات النموذج.
-- محادثات متعددة، عناوين تلقائية، بث الإجابة مع زر إيقاف.
-- واجهة بالعربية والإنجليزية.
-- وضع المالك ولوحة إدارة محلية (`admin.py`).
-- مجموعة تقييم (`eval_set.json`) واختبار ضغط (`load_test.py`).
-
-### التشغيل السريع
-```bash
-git clone https://github.com/<اسم-المستخدم>/<اسم-المستودع>.git
-cd <اسم-المستودع>
-python -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
-cp .env.example .env     # املأ القيم
-streamlit run step5_app.py
-```
-للتطوير المحلي فقط: `DARSAI_OWNER=1` و`DARSAI_ENV=development`. **لا تستعملهما في الإنتاج.**
-
-### ملاحظات مهمة
-- لا ترفع `.env` ولا مجلد `data/` إلى GitHub أبداً (فيه بيانات المستخدمين وملفات دروس قد تكون محمية بحقوق النشر).
-- ضع حدّ إنفاق وتنبيهاً لمفتاح Gemini من Google AI Studio.
-- للنشر: Caddy للـ HTTPS (ملف `Caddyfile`)، نسخ احتياطي عبر `backup.sh`، وشغّل `admin.py` محلياً فقط.
-- جميع المتغيرات وشرحها في الجدول الإنجليزي أعلاه وفي `.env.example`.
